@@ -1,0 +1,6 @@
+{
+  "name": "KidsStory - Персонализированные сказки и видеоистории",
+  "description": "Генератор волшебных персонализированных сказок, видеоисторий и аудиосказок для детей с нейросетями, личным кабинетом родителей и шерингом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
